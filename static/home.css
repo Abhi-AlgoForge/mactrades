@@ -1,0 +1,295 @@
+
+@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400');
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Source Sans Pro', sans-serif;
+  background-color: #1d243d;
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-height: auto;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-color: rgb(33, 41, 66);
+  border-radius: 9px;
+  border-top: 10px solid #79a6fe;
+  border-bottom: 10px solid #8BD17C;
+  width: 500px;
+  box-shadow: 1px 1px 108.8px 19.2px rgb(25, 31, 53);
+  animation: fadeIn 0.8s ease-in-out forwards;
+  opacity: 0;
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* Change Later */
+#dashboard-container {
+  display: none;
+
+}
+
+/* Additional styles for dashboard content */
+.dashboard {
+  backface-visibility: hidden; /* Ensure proper rendering during the flip effect */
+}
+
+.dashboard-controls {
+  margin-top: 20px;
+  color: #dfdeee;
+}
+
+
+.box h4 {
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #5c6bc0; 
+  font-size: 18px;
+  margin-top:40px;
+}
+
+.box h4 span {
+  color: #dfdeee;
+  font-weight: lighter;
+}
+
+.box h5 {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 13px;
+  color: #a1a4ad;
+  letter-spacing: 1.5px;
+  margin-top: -15px;
+  margin-bottom: 70px;
+}
+
+.form-group {
+    text-align: left;
+    margin-top: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
+    color: #a1a4ad;
+}
+
+.form-group3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.form-group3 label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
+    color: #a1a4ad;
+    border: 1px solid #79a6fe;
+}
+
+
+.box .gp3-field{
+  display: block;
+  background: #262e49;
+  border: 0;
+  border-radius: 5px;
+  padding: 14px 10px;
+  width: 50px;
+  outline: none;
+  color: #d6d6d6;
+      -webkit-transition: all .2s ease-out;
+    -moz-transition: all .2s ease-out;
+    -ms-transition: all .2s ease-out;
+    -o-transition: all .2s ease-out;
+    transition: all .2s ease-out;
+
+}
+
+.box .gp3-field[type = "text"]:focus{
+  border: 1px solid #79A6FE;
+}
+
+.box .input-field[type="text"],
+.box .input-field[type="password"],
+.box .input-field{
+  display: block;
+  margin: 0px auto;
+  background: #262e49;
+  border: 0;
+  border-radius: 5px;
+  padding: 14px 10px;
+  width: 100%;
+  outline: none;
+  color: #d6d6d6;
+      -webkit-transition: all .2s ease-out;
+    -moz-transition: all .2s ease-out;
+    -ms-transition: all .2s ease-out;
+    -o-transition: all .2s ease-out;
+    transition: all .2s ease-out;
+  
+}
+
+.box .input-field[type = "text"]:focus,
+.box .input-field[type = "password"]:focus,
+.box .listInput:focus {
+  border: 1px solid #79A6FE;
+}
+
+.box #userList {
+  border-radius: 20px;
+  list-style-type: none;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid #79a6fe;
+}
+
+#userList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; /* Adjust the spacing between items */
+}
+
+#userList li input {
+    flex: 1;
+    margin: 0 5px;
+    height: 35px;
+    padding: 10px;
+    background: #262e49;
+    border: 0;
+    border-radius: 5px;
+    padding: 14px 10px;
+    width: 140px;
+    outline: none;
+    color: #d6d6d6;
+        -webkit-transition: all .2s ease-out;
+        -moz-transition: all .2s ease-out;
+        -ms-transition: all .2s ease-out;
+        -o-transition: all .2s ease-out;
+        transition: all .2s ease-out;
+}
+
+.delBtn {
+    width: 70px;
+    height: 35px;
+    padding: 0 10px;
+    border:0;
+  background: #EE4B2B;
+  color: #dfdeee;
+  border-radius: 100px;
+  font-size: 12px;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+a{
+  color: #5c7fda;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.btn1 {
+  border:0;
+  background: #7f5feb;
+  color: #dfdeee;
+  border-radius: 100px;
+  width: 340px;
+  height: 49px;
+  font-size: 16px;
+  position: relative;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn1:hover {
+  background: #5d33e6;
+}
+
+.form-group2 {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.form-group2 label {
+    display: block;
+    margin-left: 0px;
+    font-size: 14px;
+    margin-bottom: 2px;
+    color: #a1a4ad;
+
+}
+
+.box .addBtn {
+  border:0;
+  background: #7f5feb;
+  color: #dfdeee;
+  border-radius: 100px;
+  width: 80px;
+  height: 35px;
+  font-size: 12px;
+  position: relative;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.deleteBtn {
+  border:0;
+  background: #EE4B2B;
+  color: #dfdeee;
+  border-radius: 100px;
+  width: 70px;
+  height: 19px;
+  font-size: 12px;
+  position: relative;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+
+.typcn {
+  position: absolute;
+  left: 339px;
+  top: 282px;
+  color: #3b476b;
+  font-size: 22px;
+  cursor: pointer;
+}      
+
+.typcn.active {
+  color: #7f60eb;
+}

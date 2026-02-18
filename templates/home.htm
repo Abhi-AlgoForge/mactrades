@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/home.css">
+    <title>Login Page</title>
+</head>
+<body>
+<div class="container" id="login-container">
+    <form name="form1" class="box">
+        <h4>Admin<span>Dashboard</span></h4>
+        <h5>Binance Webhook Bot.</h5>
+        <div class="form-group">
+            <label for="usrId">User ID:</label>
+            <input type="text" name="usrId" class="input-field" id="usrId" autocomplete="off">
+            <i class="typcn typcn-eye" id="eye"></i>
+        </div>
+        <div class="form-group">
+            <label for="pwd">Password:</label>
+            <input type="password" name="password" class="input-field" id="pwd" autocomplete="off">
+        </div>
+        <input type="submit" value="Sign in" class="btn1" id="signIn">
+    </form>
+</div>
+<div class="container" id="dashboard-container">
+    <form name="form2" class="box dashboard" onsubmit="return saveApiKeys()">
+        <h4>Dash</h4>
+
+        <div class="form-group">
+            <label for="apiKey">API Key:</label>
+            <input type="text" name="apiKey" id="apiKey" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="apiSecret">API Secret:</label>
+            <input type="text" name="apiSecret" id="apiSecret" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="apiPassphrase">API Passphrase:</label>
+            <input type="text" name="apiPassphrase" id="apiPassphrase" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="tgID">Telegram ID:</label>
+            <input type="text" name="tgID" id="tgID" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="stopLoss">Stop Loss %:</label>
+            <input type="text" name="stopLoss" id="stopLoss" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="takeProfit">TP Qty Mode:</label>
+            <input type="text" name="takeProfit" id="takeProfit" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="tp1_qty">TP Qty%:</label>
+            <div class="form-group3">
+                <input type="text" name="takeProfitPer" id="tp1_qty" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp2_qty" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp3_qty" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp4_qty" class="gp3-field" autocomplete="off">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="tp1">TP%:</label>
+            <div class="form-group3">
+                <input type="text" name="takeProfitPer" id="tp1" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp2" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp3" class="gp3-field" autocomplete="off">
+                <input type="text" name="takeProfitPer" id="tp4" class="gp3-field" autocomplete="off">
+            </div>
+        </div>
+
+
+        <div class="form-group">
+            <label for="risk">Risk %:</label>
+            <input type="text" name="risk" id="risk" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="lev">Leverage %:</label>
+            <input type="text" name="lev" id="lev" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="marginMode">Margin Mode:</label>
+            <input type="text" name="marginMode" id="marginMode" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="botStat">Bot Status:</label>
+            <input type="text" name="botStat" id="botStat" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="minBal">Minimum Balance:</label>
+            <input type="text" name="minBal" id="minBal" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="orderMode">Order Mode:</label>
+            <input type="text" name="orderMode" id="orderMode" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="myUsrId" id="myUsrIdLabel">My Usr ID:</label>
+            <input type="text" name="myUsrId" id="myUsrId" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="myPwd" id="myPwdLabel">My Pass:</label>
+            <input type="text" name="myPwd" id="myPwd" class="input-field" autocomplete="off">
+        </div>
+
+        <div class="form-group2" id="grp2">
+            <label for="userList">User List</label>
+            <ul id="userList" class="userList">
+            </ul>
+            <button type="button" class="addBtn" onclick="addUser()">Add User</button>
+        </div>
+
+        <div class="form-group">
+            <label for="blacklistKeywords">Blacklist Keywords:</label>
+            <textarea name="blacklistKeywords" id="blacklistKeywords" class="input-field" autocomplete="off"></textarea>
+        </div>
+
+        <input type="submit" value="Overwrite" class="btn1" id="overwriteBtn">
+        <button type="button" class="btn1" id="signOutBtn">SignOut</button>
+    </form>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="/static/home.js"></script>
+</body>
+</html>

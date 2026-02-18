@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Zip files
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment / Secrets
+.env
+config.json
+
+# Runtime JSON configs
+*.json
+!requirements.txt
+
+# Logs
+*.log
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
